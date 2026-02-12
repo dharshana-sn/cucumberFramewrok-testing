@@ -1,0 +1,21 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Test Suite" parallel="false">
+    <test name="Login Tests">
+        <parameter name="cucumber.filter.tags" value="@login"/>
+        <classes>
+            <class name="runners.TestRunner"/>
+        </classes>
+    </test>
+    <test name="Add to Cart Tests">
+        <parameter name="cucumber.filter.tags" value="@cart"/>
+        <classes>
+            <class name="runners.TestRunner"/>
+        </classes>
+    </test>
+    <test name="Search Tests">
+        <parameter name="cucumber.filter.tags" value="@search"/>
+        <classes>
+            <class name="runners.TestRunner"/>
+        </classes>
+    </test>
+</suite>
